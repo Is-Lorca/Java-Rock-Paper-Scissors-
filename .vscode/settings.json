@@ -29,5 +29,16 @@
 	"dataworkspace.excludedProjects": [
 		"src/data/data.sqlproj",
 		"bin/data/data.sqlproj"
-	]
+	],
+	"files.exclude": {
+		"**/.git": true,
+		"**/.svn": true,
+		"**/.hg": true,
+		"**/.DS_Store": true,
+		"**/Thumbs.db": true,
+		".gitignore": true,
+		".vscode/sessions.json": true,
+		"src/Main.class": true
+	},
+	"explorerExclude.backup": {}
 }
