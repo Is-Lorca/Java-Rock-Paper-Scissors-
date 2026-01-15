@@ -137,31 +137,17 @@ public class Main {
         if(user.equals(computer)){
             System.out.println("\nA draw!");
         }
-        else if(user.equals("scissors")&& computer.equals("rock")){
-            System.out.println("\nComputer wins!");
-            points[1] = points[1] + 1;
-        }
-        else if(user.equals("rock")&& computer.equals("scissors")){
+        else if((user.equals("rock")&& computer.equals("scissors")) ||
+                (user.equals("paper")&& computer.equals("rock")) ||
+                (user.equals("scissors")&& computer.equals("paper"))){
+            
             System.out.println("\nUser wins!");
             points[0] = points[0] + 1;
         }
-        else if(user.equals("rock")&& computer.equals("paper")){
+        else{
             System.out.println("\nComputer wins!");
             points[1] = points[1] + 1;
         }
-        else if(user.equals("paper")&& computer.equals("rock")){
-            System.out.println("\nUser wins!");
-            points[0] = points[0] + 1;
-        }
-        else if(user.equals("paper")&& computer.equals("scissors")){
-            System.out.println("\nComputer wins!");
-            points[1] = points[1] + 1;
-        }
-        else if(user.equals("scissors")&& computer.equals("paper")){
-            System.out.println("\nUser wins!");
-            points[0] = points[0] + 1;
-        }
-        
         return points;
     }
 }
